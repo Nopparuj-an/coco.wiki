@@ -101,11 +101,11 @@ git clone https://github.com/tchoopojcharoen/ROS2_pkg_cpp_py
 ```bash
 . ROS2_pkg_cpp_py/install_pkg.bash FRA501_ws/ my_controller
 ```
-This should run without issue
+3. This should run without issue
 ```bash
 ros2 run my_controller dummy_script.py
 ```
-3. Now edit `dummy_script.py` node.
+4. Now edit `dummy_script.py` node.
 
 ***
 
@@ -184,11 +184,11 @@ self.set_parameters([p])
 ```sh
 ros2 run turtlesim turtlesim_node
 ```
-1. Launch Controller
+3. Launch Controller
 ```sh
 ros2 run turtlesim_control controller.py --ros-args -r __ns:=/turtle1 -p angular_gain:=10.0
 ```
-1. Launch Scheduler
+4. Launch Scheduler
 ```sh
 VP_FILE=~/FRA501_ws/src/turtlesim_control/via_point/via_point_01.yaml
 ros2 run turtlesim_control scheduler.py --ros-args -r __ns:=/turtle1 -f $VP_FILE
