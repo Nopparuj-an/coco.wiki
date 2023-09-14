@@ -193,9 +193,4 @@ ros2 run turtlesim_control controller.py --ros-args -r __ns:=/turtle1 -p angular
 VP_FILE=~/FRA501_ws/src/turtlesim_control/via_point/via_point_01.yaml
 ros2 run turtlesim_control scheduler.py --ros-args -r __ns:=/turtle1 -f $VP_FILE
 ```
-
-***
-
-## Creating Launch Script
-
-1. In `turtlesim_control` create folder `launch` and add it to `cmakelist`
+5. In `turtlesim_control` create folder `launch` and add it to `cmakelist`
