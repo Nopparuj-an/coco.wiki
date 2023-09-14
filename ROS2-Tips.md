@@ -1,4 +1,5 @@
-**Getting Started with ROS**
+## Getting Started with ROS
+
 1. create a folder `/FRA501_ws`
 2. create `/src` in `/FRA501_ws`
 3. edit `~/.bashrc`
@@ -14,18 +15,18 @@ colcon build
 ```bash
 git clone https://github.com/tchoopojcharoen/turtlesim_plus
 ```
-6. go back to `/FRA501_ws`, run
+6. go back to `/FRA501_ws`, run build. Or use `coco`, [Get it here](https://github.com/Nopparuj-an/coco)
 ```bash
 colcon build
 ```
-7.run
+7. run
 ```bash
 ros2 run turtlesim_plus turtlesim_plus_node.py
 ```
 
-<br><br>
+***
 
-**Exploring ROS2 Command**
+## Exploring ROS2 Command
 
 While the `turtlesim_plus` is running:
 - Show available node
@@ -88,9 +89,10 @@ ros2 param get /turtlesim_plus_node background_r
 ros2 param set /turtlesim_plus_node background_r 255
 ```
 
-<br><br>
+***
 
-**Building package:**
+## Building package
+
 1. Install the tool
 ```bash
 git clone https://github.com/tchoopojcharoen/ROS2_pkg_cpp_py
@@ -105,15 +107,15 @@ ros2 run my_controller dummy_script.py
 ```
 3. Now edit `dummy_script.py` node.
 
-<br><br>
+***
 
 **Adding more script to a package**
 1. Create the file. For example in `src/my_controller/scripts/my_controller.py`
 2. Add the file to `CMakeLists.txt` of that package folder.
 
-<br><br>
+***
 
-**Creating custom msg and srv**
+## Creating custom msg and srv
 
 Reference https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Custom-ROS2-Interfaces.html
 1. While inside `FRA501_ws/src/`, run
@@ -150,9 +152,10 @@ rosidl_generate_interfaces(${PROJECT_NAME}
 from my_controller_interface.srv import SetTarget
 ```
 
-<br><br>
+***
 
-**Receiving parameters in a node**
+## Receiving parameters in a node
+
 1. Import
 ```py
 from rclpy.parameter import Parameter
@@ -172,9 +175,10 @@ p = Parameter('area', Parameter.Type.DOUBLE, L*W)
 self.set_parameters([p])
 ```
 
-<br><br>
+***
 
-**Creating Launch Script**
+## Creating Launch Script
+
 1. Download `https://github.com/kittinook/FRA501/tree/launch-exercise`
 2. Launch `turtlesim`
 ```sh
@@ -190,7 +194,8 @@ VP_FILE=~/FRA501_ws/src/turtlesim_control/via_point/via_point_01.yaml
 ros2 run turtlesim_control scheduler.py --ros-args -r __ns:=/turtle1 -f $VP_FILE
 ```
 
-<br><br>
+***
 
-**Creating Launch Script**
+## Creating Launch Script
+
 1. In `turtlesim_control` create folder `launch` and add it to `cmakelist`
